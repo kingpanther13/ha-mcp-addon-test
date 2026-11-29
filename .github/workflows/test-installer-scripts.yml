@@ -11,8 +11,6 @@ on:
       - 'scripts/install-macos.sh'
       - 'scripts/install-windows.ps1'
       - '.github/workflows/test-installer-scripts.yml'
-  schedule:
-    - cron: '0 21 * * *'  # Daily at 4pm Eastern
   workflow_dispatch:
 
 jobs:
