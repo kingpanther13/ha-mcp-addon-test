@@ -174,7 +174,7 @@ dev = [
     "pytest-xdist>=3.9.0",
     "requests>=2.25.0",
     "ruff>=0.17.8",
-    "testcontainers>=4.13.0",
+    "testcontainers>=4.16.0",
 ]
 
 # Semantic versioning configuration
